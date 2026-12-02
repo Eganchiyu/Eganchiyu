@@ -7,9 +7,9 @@
 **做 LLM Agent 与长期记忆的探索者**，相信 AI 也可以有“生物感”——
 也喜欢折腾音频、硬件和 Linux，偶尔写写博客记录踩过的坑。
 
-<a href="https://eganchiyu.github.io"><img src="https://img.shields.io/badge/Blog-eganchiyu.github.io-FF7EB6?style=flat-square&labelColor=FFF4FA"/></a>
-<img src="https://img.shields.io/github/followers/Eganchiyu?style=flat-square&label=Followers&color=A78BFA&labelColor=F5F1FF"/>
-<img src="https://komarev.com/ghpvc/?username=Eganchiyu&style=flat-square&color=5EC8FA&label=Visitors"/>
+<a href="https://eganchiyu.github.io"><img src="https://img.shields.io/badge/Blog-eganchiyu.github.io-45BDF2?style=flat-square&labelColor=F0F8FF"/></a>
+<img src="https://img.shields.io/github/followers/Eganchiyu?style=flat-square&label=Followers&color=9C9DFF&labelColor=F0F8FF"/>
+<img src="https://komarev.com/ghpvc/?username=Eganchiyu&style=flat-square&color=FF8CC6&label=Visitors"/>
 
 </div>
 

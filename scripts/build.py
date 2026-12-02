@@ -43,9 +43,9 @@ FONT = "'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans
 MONO = "'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace"
 
 # 亮色二次元配色
-INK, MUTED, LINE = "#3B3355", "#8A84A3", "#EFE6F6"
-PINK, LAV, SKY, MINT, PEACH = "#FF7EB6", "#A78BFA", "#5EC8FA", "#4FD8C4", "#FFB27A"
-PALETTE = [PINK, LAV, SKY, MINT, PEACH, "#C9C3DA"]
+INK, MUTED, LINE = "#2B3A57", "#7B8DAD", "#E2EDF9"
+PINK, LAV, SKY, MINT, PEACH = "#FF8CC6", "#9C9DFF", "#45BDF2", "#4FDCD6", "#FFD27A"
+PALETTE = [SKY, PINK, LAV, MINT, PEACH, "#C3D2E8"]
 
 
 def esc(s) -> str:
@@ -186,14 +186,14 @@ def build_hero() -> str:
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#FFF4FA"/><stop offset=".55" stop-color="#F5F1FF"/><stop offset="1" stop-color="#EAF7FF"/>
+    <stop offset="0" stop-color="#F0F8FF"/><stop offset=".6" stop-color="#F6FAFF"/><stop offset="1" stop-color="#FFF2F9"/>
   </linearGradient>
   <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="640" y2="0" spreadMethod="repeat">
-    <stop offset="0" stop-color="{PINK}"/><stop offset=".35" stop-color="{LAV}"/><stop offset=".7" stop-color="{SKY}"/><stop offset="1" stop-color="{PINK}"/>
+    <stop offset="0" stop-color="{SKY}"/><stop offset=".35" stop-color="{LAV}"/><stop offset=".7" stop-color="{PINK}"/><stop offset="1" stop-color="{SKY}"/>
     <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="640 0" dur="9s" repeatCount="indefinite"/>
   </linearGradient>
   <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{PINK}"/><stop offset="1" stop-color="{SKY}"/></linearGradient>
-  <radialGradient id="petal"><stop offset="0" stop-color="#FFE3EF"/><stop offset="1" stop-color="#FFA9CC"/></radialGradient>
+  <radialGradient id="petal"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFB3D8"/></radialGradient>
   <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
   <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
   <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="{LAV}" fill-opacity=".18"/></pattern>
@@ -221,9 +221,9 @@ def build_hero() -> str:
   <rect width="{W}" height="{H}" fill="url(#bg)"/>
   <rect width="{W}" height="{H}" fill="url(#dots)"/>
   <g filter="url(#blur)" opacity=".55">
-    <circle class="blob" cx="180" cy="40" r="130" fill="#FFC6E0"/>
-    <circle class="blob" style="animation-delay:-6s" cx="760" cy="330" r="150" fill="#D9CCFF"/>
-    <circle class="blob" style="animation-delay:-11s" cx="1080" cy="40" r="140" fill="#BDE8FF"/>
+    <circle class="blob" cx="180" cy="40" r="130" fill="#BFE5FF"/>
+    <circle class="blob" style="animation-delay:-6s" cx="760" cy="330" r="150" fill="#D7DAFF"/>
+    <circle class="blob" style="animation-delay:-11s" cx="1080" cy="40" r="140" fill="#FFD3EA"/>
   </g>
 
   <!-- 轨道徽记 -->
@@ -339,9 +339,9 @@ def build_dashboard(days, repos, now) -> str:
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
 <defs>
-  <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{LAV}"/><stop offset=".6" stop-color="{PINK}"/><stop offset="1" stop-color="{PEACH}"/></linearGradient>
-  <linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{PINK}" stop-opacity=".28"/><stop offset="1" stop-color="{LAV}" stop-opacity="0"/></linearGradient>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FBF8FF"/></linearGradient>
+  <linearGradient id="ln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{SKY}"/><stop offset=".55" stop-color="{LAV}"/><stop offset="1" stop-color="{PINK}"/></linearGradient>
+  <linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{SKY}" stop-opacity=".26"/><stop offset="1" stop-color="{LAV}" stop-opacity="0"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F4F9FF"/></linearGradient>
   <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
 </defs>
 <style>
@@ -372,7 +372,7 @@ def build_dashboard(days, repos, now) -> str:
   <rect x="{px-38:.0f}" y="{py-36:.0f}" width="76" height="22" rx="11" fill="{INK}"/>
   <text x="{px:.0f}" y="{py-21:.0f}" font-size="12" fill="#fff" text-anchor="middle">峰值 {max(series)}/周</text>
 </g>
-<circle r="4" fill="{SKY}" filter="url(#glow)" opacity=".9">
+<circle r="4" fill="{PINK}" filter="url(#glow)" opacity=".9">
   <animateMotion dur="9s" begin="2.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.75;1" calcMode="linear" path="{line}"/>
 </circle>
 {''.join(months)}
@@ -423,8 +423,8 @@ def build_footer() -> str:
         return smooth_path(pts) + f" L2400,{H} L0,{H}Z"
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
 <defs><clipPath id="c"><rect width="{W}" height="{H}" rx="20"/></clipPath>
-<linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#FFD3E6"/><stop offset="1" stop-color="#D8CCFF"/></linearGradient>
-<linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#CDEBFF"/><stop offset="1" stop-color="#FFD9EA"/></linearGradient></defs>
+<linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#CBE9FF"/><stop offset="1" stop-color="#DADBFF"/></linearGradient>
+<linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#E3F4FF"/><stop offset="1" stop-color="#FFDBEE"/></linearGradient></defs>
 <style>.w{{animation:w 14s linear infinite}}.w2{{animation-duration:20s;animation-direction:reverse}}@keyframes w{{to{{transform:translateX(-1200px)}}}}</style>
 <g clip-path="url(#c)">
 <path class="w" d="{wave(8, 0, 52)}" fill="url(#a)" opacity=".7"/>

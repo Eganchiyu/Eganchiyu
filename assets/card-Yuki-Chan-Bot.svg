@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="580" height="150" viewBox="0 0 580 150" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7EB6"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#45BDF2"/><stop offset="1" stop-color="#FF8CC6"/></linearGradient></defs>
 <style>.tw{transform-box:fill-box;transform-origin:center;animation:tw 3.6s ease-in-out infinite}@keyframes tw{50%{opacity:.25;transform:scale(.7) rotate(45deg)}}</style>
-<rect x=".5" y=".5" width="579" height="149" rx="18" fill="#fff" stroke="#EFE6F6"/>
+<rect x=".5" y=".5" width="579" height="149" rx="18" fill="#fff" stroke="#E2EDF9"/>
 <rect x="18" y="26" width="5" height="98" rx="2.5" fill="url(#g)"/>
-<text x="40" y="50" font-size="20" font-weight="700" fill="#3B3355">Yuki-Chan-Bot</text>
-<path class="tw" style="animation-delay:-0.0s" d="M548,25 Q549.54,30.46 555,32 Q549.54,33.54 548,39 Q546.46,33.54 541,32 Q546.46,30.46 548,25Z" fill="#FF7EB6" opacity=".8"/>
-<text x="40" y="82" font-size="14" fill="#8A84A3">🌸 基于LLM的异步 AI 助手：集成“生物感”精力系统、双池 RAG 长效记忆与</text><text x="40" y="104" font-size="14" fill="#8A84A3">多模态视觉感知的电子妹妹</text>
-<circle cx="46" cy="125" r="5" fill="#FF7EB6"/>
-<text x="58" y="130" font-size="13" fill="#3B3355">Python</text>
-<text x="125" y="130" font-size="13" fill="#8A84A3">★ 8</text>
-<text x="552" y="130" font-size="12" fill="#8A84A3" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace">2026-11-27</text>
+<text x="40" y="50" font-size="20" font-weight="700" fill="#2B3A57">Yuki-Chan-Bot</text>
+<path class="tw" style="animation-delay:-0.0s" d="M548,25 Q549.54,30.46 555,32 Q549.54,33.54 548,39 Q546.46,33.54 541,32 Q546.46,30.46 548,25Z" fill="#45BDF2" opacity=".8"/>
+<text x="40" y="82" font-size="14" fill="#7B8DAD">🌸 基于LLM的异步 AI 助手：集成“生物感”精力系统、双池 RAG 长效记忆与</text><text x="40" y="104" font-size="14" fill="#7B8DAD">多模态视觉感知的电子妹妹</text>
+<circle cx="46" cy="125" r="5" fill="#45BDF2"/>
+<text x="58" y="130" font-size="13" fill="#2B3A57">Python</text>
+<text x="125" y="130" font-size="13" fill="#7B8DAD">★ 8</text>
+<text x="552" y="130" font-size="12" fill="#7B8DAD" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace">2026-11-27</text>
 </svg>

@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#FFF4FA"/><stop offset=".55" stop-color="#F5F1FF"/><stop offset="1" stop-color="#EAF7FF"/>
+    <stop offset="0" stop-color="#F0F8FF"/><stop offset=".6" stop-color="#F6FAFF"/><stop offset="1" stop-color="#FFF2F9"/>
   </linearGradient>
   <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="640" y2="0" spreadMethod="repeat">
-    <stop offset="0" stop-color="#FF7EB6"/><stop offset=".35" stop-color="#A78BFA"/><stop offset=".7" stop-color="#5EC8FA"/><stop offset="1" stop-color="#FF7EB6"/>
+    <stop offset="0" stop-color="#45BDF2"/><stop offset=".35" stop-color="#9C9DFF"/><stop offset=".7" stop-color="#FF8CC6"/><stop offset="1" stop-color="#45BDF2"/>
     <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="640 0" dur="9s" repeatCount="indefinite"/>
   </linearGradient>
-  <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7EB6"/><stop offset="1" stop-color="#5EC8FA"/></linearGradient>
-  <radialGradient id="petal"><stop offset="0" stop-color="#FFE3EF"/><stop offset="1" stop-color="#FFA9CC"/></radialGradient>
+  <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8CC6"/><stop offset="1" stop-color="#45BDF2"/></linearGradient>
+  <radialGradient id="petal"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#FFB3D8"/></radialGradient>
   <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
   <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
-  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#A78BFA" fill-opacity=".18"/></pattern>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#9C9DFF" fill-opacity=".18"/></pattern>
   <clipPath id="card"><rect width="1200" height="340" rx="24"/></clipPath>
 </defs>
 <style>
@@ -19,7 +19,7 @@
   @keyframes drift{to{transform:translate(60px,-30px)}}
   .pt{animation:fall linear infinite;opacity:.85}
   @keyframes fall{0%{transform:translate(0,-30px) rotate(0)}100%{transform:translate(-160px,380px) rotate(340deg)}}
-  .tg{font-size:24px;fill:#8A84A3;opacity:0;animation:tg 10.5s ease-in-out infinite both}
+  .tg{font-size:24px;fill:#7B8DAD;opacity:0;animation:tg 10.5s ease-in-out infinite both}
   @keyframes tg{0%{opacity:0;transform:translateY(10px)}5%,28%{opacity:1;transform:none}33%,100%{opacity:0;transform:translateY(-10px)}}
   .caret{animation:blink 1.1s steps(1) infinite}
   @keyframes blink{50%{opacity:0}}
@@ -36,41 +36,41 @@
   <rect width="1200" height="340" fill="url(#bg)"/>
   <rect width="1200" height="340" fill="url(#dots)"/>
   <g filter="url(#blur)" opacity=".55">
-    <circle class="blob" cx="180" cy="40" r="130" fill="#FFC6E0"/>
-    <circle class="blob" style="animation-delay:-6s" cx="760" cy="330" r="150" fill="#D9CCFF"/>
-    <circle class="blob" style="animation-delay:-11s" cx="1080" cy="40" r="140" fill="#BDE8FF"/>
+    <circle class="blob" cx="180" cy="40" r="130" fill="#BFE5FF"/>
+    <circle class="blob" style="animation-delay:-6s" cx="760" cy="330" r="150" fill="#D7DAFF"/>
+    <circle class="blob" style="animation-delay:-11s" cx="1080" cy="40" r="140" fill="#FFD3EA"/>
   </g>
 
   <!-- 轨道徽记 -->
   <g opacity=".9">
-    <circle cx="985" cy="170" r="128" fill="none" stroke="#A78BFA" stroke-opacity=".28" stroke-dasharray="2 7" stroke-linecap="round"/>
-    <circle cx="985" cy="170" r="92" fill="none" stroke="#5EC8FA" stroke-opacity=".32"/>
-    <circle cx="985" cy="170" r="56" fill="none" stroke="#FF7EB6" stroke-opacity=".3" stroke-dasharray="10 6"/>
-    <g class="spin"><circle cx="1113" cy="170" r="7" fill="#4FD8C4"/><circle cx="857" cy="170" r="4" fill="#FFB27A"/></g>
-    <g class="spin r"><circle cx="985" cy="78" r="9" fill="#5EC8FA"/><circle cx="985" cy="78" r="15" fill="#5EC8FA" opacity=".2"/></g>
-    <g class="spin f"><circle cx="1041" cy="170" r="5.5" fill="#FF7EB6"/></g>
+    <circle cx="985" cy="170" r="128" fill="none" stroke="#9C9DFF" stroke-opacity=".28" stroke-dasharray="2 7" stroke-linecap="round"/>
+    <circle cx="985" cy="170" r="92" fill="none" stroke="#45BDF2" stroke-opacity=".32"/>
+    <circle cx="985" cy="170" r="56" fill="none" stroke="#FF8CC6" stroke-opacity=".3" stroke-dasharray="10 6"/>
+    <g class="spin"><circle cx="1113" cy="170" r="7" fill="#4FDCD6"/><circle cx="857" cy="170" r="4" fill="#FFD27A"/></g>
+    <g class="spin r"><circle cx="985" cy="78" r="9" fill="#45BDF2"/><circle cx="985" cy="78" r="15" fill="#45BDF2" opacity=".2"/></g>
+    <g class="spin f"><circle cx="1041" cy="170" r="5.5" fill="#FF8CC6"/></g>
     <g class="pulse">
       <circle cx="985" cy="170" r="30" fill="url(#core)" opacity=".35" filter="url(#glow)"/>
       <path d="M985,144 Q990.72,164.28 1011,170 Q990.72,175.72 985,196 Q979.28,175.72 959,170 Q979.28,164.28 985,144Z" fill="url(#core)"/>
       <circle cx="985" cy="170" r="4" fill="#fff"/>
     </g>
-    <path d="M1135,53 Q1136.54,58.46 1142,60 Q1136.54,61.54 1135,67 Q1133.46,61.54 1128,60 Q1133.46,58.46 1135,53Z" fill="#FF7EB6" opacity=".7"/>
-    <path d="M825,270 Q826.1,273.9 830,275 Q826.1,276.1 825,280 Q823.9,276.1 820,275 Q823.9,273.9 825,270Z" fill="#A78BFA" opacity=".7"/>
+    <path d="M1135,53 Q1136.54,58.46 1142,60 Q1136.54,61.54 1135,67 Q1133.46,61.54 1128,60 Q1133.46,58.46 1135,53Z" fill="#FF8CC6" opacity=".7"/>
+    <path d="M825,270 Q826.1,273.9 830,275 Q826.1,276.1 825,280 Q823.9,276.1 820,275 Q823.9,273.9 825,270Z" fill="#9C9DFF" opacity=".7"/>
   </g>
 
   <g transform="translate(80,0) scale(0.8)"><path class="pt" d="M0,-7 C4,-7 7,-3 5,2 C4,5 2,7 0,5 C-2,7 -4,5 -5,2 C-7,-3 -4,-7 0,-7Z" style="animation-duration:11s;animation-delay:-0s" fill="url(#petal)"/></g><g transform="translate(230,0) scale(1.1)"><path class="pt" d="M0,-7 C4,-7 7,-3 5,2 C4,5 2,7 0,5 C-2,7 -4,5 -5,2 C-7,-3 -4,-7 0,-7Z" style="animation-duration:14s;animation-delay:-4s" fill="url(#petal)"/></g><g transform="translate(390,0) scale(1.4)"><path class="pt" d="M0,-7 C4,-7 7,-3 5,2 C4,5 2,7 0,5 C-2,7 -4,5 -5,2 C-7,-3 -4,-7 0,-7Z" style="animation-duration:12s;animation-delay:-7s" fill="url(#petal)"/></g><g transform="translate(560,0) scale(0.8)"><path class="pt" d="M0,-7 C4,-7 7,-3 5,2 C4,5 2,7 0,5 C-2,7 -4,5 -5,2 C-7,-3 -4,-7 0,-7Z" style="animation-duration:16s;animation-delay:-2s" fill="url(#petal)"/></g><g transform="translate(700,0) scale(1.1)"><path class="pt" d="M0,-7 C4,-7 7,-3 5,2 C4,5 2,7 0,5 C-2,7 -4,5 -5,2 C-7,-3 -4,-7 0,-7Z" style="animation-duration:13s;animation-delay:-9s" fill="url(#petal)"/></g><g transform="translate(850,0) scale(1.4)"><path class="pt" d="M0,-7 C4,-7 7,-3 5,2 C4,5 2,7 0,5 C-2,7 -4,5 -5,2 C-7,-3 -4,-7 0,-7Z" style="animation-duration:15s;animation-delay:-5s" fill="url(#petal)"/></g><g transform="translate(980,0) scale(0.8)"><path class="pt" d="M0,-7 C4,-7 7,-3 5,2 C4,5 2,7 0,5 C-2,7 -4,5 -5,2 C-7,-3 -4,-7 0,-7Z" style="animation-duration:12s;animation-delay:-1s" fill="url(#petal)"/></g><g transform="translate(1110,0) scale(1.1)"><path class="pt" d="M0,-7 C4,-7 7,-3 5,2 C4,5 2,7 0,5 C-2,7 -4,5 -5,2 C-7,-3 -4,-7 0,-7Z" style="animation-duration:14s;animation-delay:-6s" fill="url(#petal)"/></g><g transform="translate(1180,0) scale(1.4)"><path class="pt" d="M0,-7 C4,-7 7,-3 5,2 C4,5 2,7 0,5 C-2,7 -4,5 -5,2 C-7,-3 -4,-7 0,-7Z" style="animation-duration:17s;animation-delay:-10s" fill="url(#petal)"/></g>
 
   <g class="up" style="animation-delay:.05s">
-    <text x="66" y="88" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace" font-size="15" letter-spacing="4" fill="#A78BFA">✦ HELLO, TRAVELER — I'M</text>
+    <text x="66" y="88" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace" font-size="15" letter-spacing="4" fill="#9C9DFF">✦ HELLO, TRAVELER — I'M</text>
   </g>
   <g class="up" style="animation-delay:.18s">
     <text x="60" y="172" font-size="92" font-weight="800" letter-spacing="-1" fill="url(#name)">Eganchiyu</text>
   </g>
   <g transform="translate(66,226)"><g class="up" style="animation-delay:.35s">
-    <text x="0" y="0" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace" font-size="22" fill="#FF7EB6" class="caret">›</text>
+    <text x="0" y="0" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace" font-size="22" fill="#FF8CC6" class="caret">›</text>
     <g transform="translate(26,0)"><text class="tg" style="animation-delay:0.0s" x="0" y="0">把想法写成会呼吸的代码</text><text class="tg" style="animation-delay:3.5s" x="0" y="0">LLM Agent · 长期记忆 · 拟人化交互</text><text class="tg" style="animation-delay:7.0s" x="0" y="0">也折腾音频、硬件，和一点点逆向</text></g>
   </g></g>
-  <g class="up" style="animation-delay:0.60s"><rect x="64" y="262" rx="14" width="119" height="28" fill="#fff" fill-opacity=".75" stroke="#FF7EB6" stroke-opacity=".55"/><circle cx="77" cy="276" r="3.5" fill="#FF7EB6"/><text x="86" y="281" font-size="14" fill="#3B3355">LLM Agent</text></g><g class="up" style="animation-delay:0.68s"><rect x="193" y="262" rx="14" width="128" height="28" fill="#fff" fill-opacity=".75" stroke="#A78BFA" stroke-opacity=".55"/><circle cx="206" cy="276" r="3.5" fill="#A78BFA"/><text x="215" y="281" font-size="14" fill="#3B3355">RAG Memory</text></g><g class="up" style="animation-delay:0.76s"><rect x="331" y="262" rx="14" width="62" height="28" fill="#fff" fill-opacity=".75" stroke="#5EC8FA" stroke-opacity=".55"/><circle cx="344" cy="276" r="3.5" fill="#5EC8FA"/><text x="353" y="281" font-size="14" fill="#3B3355">MCP</text></g><g class="up" style="animation-delay:0.84s"><rect x="403" y="262" rx="14" width="119" height="28" fill="#fff" fill-opacity=".75" stroke="#4FD8C4" stroke-opacity=".55"/><circle cx="416" cy="276" r="3.5" fill="#4FD8C4"/><text x="425" y="281" font-size="14" fill="#3B3355">Audio DSP</text></g><g class="up" style="animation-delay:0.92s"><rect x="532" y="262" rx="14" width="81" height="28" fill="#fff" fill-opacity=".75" stroke="#FFB27A" stroke-opacity=".55"/><circle cx="545" cy="276" r="3.5" fill="#FFB27A"/><text x="554" y="281" font-size="14" fill="#3B3355">ESP32</text></g><g class="up" style="animation-delay:1.00s"><rect x="623" y="262" rx="14" width="81" height="28" fill="#fff" fill-opacity=".75" stroke="#FF7EB6" stroke-opacity=".55"/><circle cx="636" cy="276" r="3.5" fill="#FF7EB6"/><text x="645" y="281" font-size="14" fill="#3B3355">Linux</text></g>
+  <g class="up" style="animation-delay:0.60s"><rect x="64" y="262" rx="14" width="119" height="28" fill="#fff" fill-opacity=".75" stroke="#45BDF2" stroke-opacity=".55"/><circle cx="77" cy="276" r="3.5" fill="#45BDF2"/><text x="86" y="281" font-size="14" fill="#2B3A57">LLM Agent</text></g><g class="up" style="animation-delay:0.68s"><rect x="193" y="262" rx="14" width="128" height="28" fill="#fff" fill-opacity=".75" stroke="#FF8CC6" stroke-opacity=".55"/><circle cx="206" cy="276" r="3.5" fill="#FF8CC6"/><text x="215" y="281" font-size="14" fill="#2B3A57">RAG Memory</text></g><g class="up" style="animation-delay:0.76s"><rect x="331" y="262" rx="14" width="62" height="28" fill="#fff" fill-opacity=".75" stroke="#9C9DFF" stroke-opacity=".55"/><circle cx="344" cy="276" r="3.5" fill="#9C9DFF"/><text x="353" y="281" font-size="14" fill="#2B3A57">MCP</text></g><g class="up" style="animation-delay:0.84s"><rect x="403" y="262" rx="14" width="119" height="28" fill="#fff" fill-opacity=".75" stroke="#4FDCD6" stroke-opacity=".55"/><circle cx="416" cy="276" r="3.5" fill="#4FDCD6"/><text x="425" y="281" font-size="14" fill="#2B3A57">Audio DSP</text></g><g class="up" style="animation-delay:0.92s"><rect x="532" y="262" rx="14" width="81" height="28" fill="#fff" fill-opacity=".75" stroke="#FFD27A" stroke-opacity=".55"/><circle cx="545" cy="276" r="3.5" fill="#FFD27A"/><text x="554" y="281" font-size="14" fill="#2B3A57">ESP32</text></g><g class="up" style="animation-delay:1.00s"><rect x="623" y="262" rx="14" width="81" height="28" fill="#fff" fill-opacity=".75" stroke="#45BDF2" stroke-opacity=".55"/><circle cx="636" cy="276" r="3.5" fill="#45BDF2"/><text x="645" y="281" font-size="14" fill="#2B3A57">Linux</text></g>
 </g>
-<rect x=".5" y=".5" width="1199" height="339" rx="24" fill="none" stroke="#EFE6F6"/>
+<rect x=".5" y=".5" width="1199" height="339" rx="24" fill="none" stroke="#E2EDF9"/>
 </svg>
