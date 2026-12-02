@@ -26,22 +26,22 @@
     <rect x="56" y="88" width="4" height="62" rx="2" fill="#FF7EB6"/>
     <text x="72" y="108" font-size="14" fill="#8A84A3">年度贡献</text>
     <text x="70" y="148" font-size="44" font-weight="800" fill="#3B3355">908</text>
-    <text x="150" y="148" font-size="14" fill="#FF7EB6" font-weight="600">次</text>
+    <text x="155" y="148" font-size="14" fill="#FF7EB6" font-weight="600">次</text>
   </g><g class="up" style="animation-delay:0.2s">
     <rect x="234" y="88" width="4" height="62" rx="2" fill="#A78BFA"/>
     <text x="250" y="108" font-size="14" fill="#8A84A3">当前连击</text>
     <text x="248" y="148" font-size="44" font-weight="800" fill="#3B3355">1</text>
-    <text x="279" y="148" font-size="14" fill="#A78BFA" font-weight="600">天</text>
+    <text x="280" y="148" font-size="14" fill="#A78BFA" font-weight="600">天</text>
   </g><g class="up" style="animation-delay:0.3s">
     <rect x="412" y="88" width="4" height="62" rx="2" fill="#5EC8FA"/>
     <text x="428" y="108" font-size="14" fill="#8A84A3">最长连击</text>
     <text x="426" y="148" font-size="44" font-weight="800" fill="#3B3355">11</text>
-    <text x="481" y="148" font-size="14" fill="#5EC8FA" font-weight="600">天</text>
+    <text x="485" y="148" font-size="14" fill="#5EC8FA" font-weight="600">天</text>
   </g><g class="up" style="animation-delay:0.4s">
     <rect x="590" y="88" width="4" height="62" rx="2" fill="#4FD8C4"/>
     <text x="606" y="108" font-size="14" fill="#8A84A3">收获星标</text>
     <text x="604" y="148" font-size="44" font-weight="800" fill="#3B3355">29</text>
-    <text x="659" y="148" font-size="14" fill="#4FD8C4" font-weight="600">★ / 22 仓库</text>
+    <text x="663" y="148" font-size="14" fill="#4FD8C4" font-weight="600">★ / 22 仓库</text>
   </g>
 
 <line x1="60" x2="750" y1="210" y2="210" stroke="#EFE6F6" stroke-dasharray="3 5"/><line x1="60" x2="750" y1="261" y2="261" stroke="#EFE6F6" stroke-dasharray="3 5"/><line x1="60" x2="750" y1="311" y2="311" stroke="#EFE6F6" stroke-dasharray="3 5"/><line x1="60" x2="750" y1="362" y2="362" stroke="#EFE6F6" stroke-dasharray="3 5"/>

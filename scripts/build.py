@@ -63,7 +63,7 @@ def fetch(url: str, accept: str = "application/vnd.github+json") -> str:
 
 def text_width(s: str, size: float) -> float:
     """粗略估算文本宽度：CJK 记 1em，其余记 0.56em。"""
-    return sum(size if ord(c) > 0x2E80 else size * 0.56 for c in s)
+    return sum(size if ord(c) > 0x2E80 else size * 0.6 for c in s)
 
 
 def wrap(s: str, size: float, width: float, lines: int) -> list[str]:
@@ -173,7 +173,7 @@ def build_hero() -> str:
 
     chips, cx = [], 64
     for i, c in enumerate(CHIPS):
-        w = text_width(c, 14) + 28
+        w = text_width(c, 14) * 1.12 + 34
         col = PALETTE[i % 5]
         chips.append(
             f'<g class="up" style="animation-delay:{0.6+i*0.08:.2f}s"><rect x="{cx:.0f}" y="262" rx="14" width="{w:.0f}" height="28" '
@@ -251,10 +251,10 @@ def build_hero() -> str:
   <g class="up" style="animation-delay:.18s">
     <text x="60" y="172" font-size="92" font-weight="800" letter-spacing="-1" fill="url(#name)">Eganchiyu</text>
   </g>
-  <g class="up" style="animation-delay:.35s" transform="translate(66,226)">
+  <g transform="translate(66,226)"><g class="up" style="animation-delay:.35s">
     <text x="0" y="0" font-family="{MONO}" font-size="22" fill="{PINK}" class="caret">›</text>
     <g transform="translate(26,0)">{''.join(tags)}</g>
-  </g>
+  </g></g>
   {''.join(chips)}
 </g>
 <rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="24" fill="none" stroke="{LINE}"/>

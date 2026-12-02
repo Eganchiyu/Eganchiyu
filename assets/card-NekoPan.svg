@@ -8,6 +8,6 @@
 <text x="40" y="82" font-size="14" fill="#8A84A3">实时分频段声道 pan 分析仪</text>
 <circle cx="46" cy="125" r="5" fill="#FFB27A"/>
 <text x="58" y="130" font-size="13" fill="#3B3355">Python</text>
-<text x="122" y="130" font-size="13" fill="#8A84A3">★ 1</text>
+<text x="125" y="130" font-size="13" fill="#8A84A3">★ 1</text>
 <text x="552" y="130" font-size="12" fill="#8A84A3" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace">2026-11-14</text>
 </svg>
