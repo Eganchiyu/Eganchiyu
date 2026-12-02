@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="150" viewBox="0 0 580 150" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB27A"/><stop offset="1" stop-color="#FF7EB6"/></linearGradient></defs>
+<style>.tw{transform-box:fill-box;transform-origin:center;animation:tw 3.6s ease-in-out infinite}@keyframes tw{50%{opacity:.25;transform:scale(.7) rotate(45deg)}}</style>
+<rect x=".5" y=".5" width="579" height="149" rx="18" fill="#fff" stroke="#EFE6F6"/>
+<rect x="18" y="26" width="5" height="98" rx="2.5" fill="url(#g)"/>
+<text x="40" y="50" font-size="20" font-weight="700" fill="#3B3355">NekoPan</text>
+<path class="tw" style="animation-delay:-2.4s" d="M548,25 Q549.54,30.46 555,32 Q549.54,33.54 548,39 Q546.46,33.54 541,32 Q546.46,30.46 548,25Z" fill="#FFB27A" opacity=".8"/>
+<text x="40" y="82" font-size="14" fill="#8A84A3">实时分频段声道 pan 分析仪</text>
+<circle cx="46" cy="125" r="5" fill="#FFB27A"/>
+<text x="58" y="130" font-size="13" fill="#3B3355">Python</text>
+<text x="122" y="130" font-size="13" fill="#8A84A3">★ 1</text>
+<text x="552" y="130" font-size="12" fill="#8A84A3" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SFMono-Regular',Menlo,monospace">2026-11-14</text>
+</svg>
