@@ -40,11 +40,11 @@
 ### ✦ 最新博文
 
 <!-- BLOG:START -->
+- `2026-12-02` · [近期工作小结与思考](https://eganchiyu.github.io/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%AE%97%E6%B3%95/2026/12/02/blog/)
 - `2026-07-29` · [更好的 VS Code + C++ 编程体验：分离源文件和可执行文件](https://eganchiyu.github.io/%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/2026/07/29/VSCode-RunCodeConfiguration/)
 - `2026-02-06` · [OR-Tools：从入门到系统构建](https://eganchiyu.github.io/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/%E7%AE%97%E6%B3%95/2026/02/06/OR-Tools/)
 - `2026-01-28` · [解剖一支词典笔：从 SSH 接管到交叉编译的系统逆向记录（未完成）](https://eganchiyu.github.io/%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/2026/01/28/YoudaoDictpen/)
 - `2026-01-26` · [SSH 的工作原理：从密钥交换到身份认证的完整通信机制](https://eganchiyu.github.io/%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/2026/01/26/ssh-working-principle/)
-- `2026-01-25` · [本地部署Jekyll博客（未完工）](https://eganchiyu.github.io/%E6%A0%91%E8%8E%93%E6%B4%BE/2026/01/25/Distribute-Blog-on-Raspi/)
 <!-- BLOG:END -->
 
 <br/>
